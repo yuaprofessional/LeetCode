@@ -110,6 +110,7 @@
 | [0200-number-of-islands](https://github.com/yuaprofessional/LeetCode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/yuaprofessional/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/yuaprofessional/LeetCode/tree/master/0210-course-schedule-ii) |
+| [0547-number-of-provinces](https://github.com/yuaprofessional/LeetCode/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/yuaprofessional/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
@@ -117,18 +118,21 @@
 | [0200-number-of-islands](https://github.com/yuaprofessional/LeetCode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/yuaprofessional/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/yuaprofessional/LeetCode/tree/master/0210-course-schedule-ii) |
+| [0547-number-of-provinces](https://github.com/yuaprofessional/LeetCode/tree/master/0547-number-of-provinces) |
 | [0994-rotting-oranges](https://github.com/yuaprofessional/LeetCode/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/yuaprofessional/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/yuaprofessional/LeetCode/tree/master/0200-number-of-islands) |
+| [0547-number-of-provinces](https://github.com/yuaprofessional/LeetCode/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/yuaprofessional/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/yuaprofessional/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/yuaprofessional/LeetCode/tree/master/0210-course-schedule-ii) |
+| [0547-number-of-provinces](https://github.com/yuaprofessional/LeetCode/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/yuaprofessional/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Topological Sort
 |  |

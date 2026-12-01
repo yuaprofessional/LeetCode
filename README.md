@@ -19,6 +19,7 @@
 | [0238-product-of-array-except-self](https://github.com/yuaprofessional/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/yuaprofessional/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/yuaprofessional/LeetCode/tree/master/0643-maximum-average-subarray-i) |
+| [0994-rotting-oranges](https://github.com/yuaprofessional/LeetCode/tree/master/0994-rotting-oranges) |
 | [2965-find-missing-and-repeated-values](https://github.com/yuaprofessional/LeetCode/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
 |  |
@@ -75,6 +76,7 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/yuaprofessional/LeetCode/tree/master/0200-number-of-islands) |
+| [0994-rotting-oranges](https://github.com/yuaprofessional/LeetCode/tree/master/0994-rotting-oranges) |
 | [2965-find-missing-and-repeated-values](https://github.com/yuaprofessional/LeetCode/tree/master/2965-find-missing-and-repeated-values) |
 ## Divide and Conquer
 |  |
@@ -111,6 +113,7 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/yuaprofessional/LeetCode/tree/master/0200-number-of-islands) |
+| [0994-rotting-oranges](https://github.com/yuaprofessional/LeetCode/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/yuaprofessional/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
 |  |

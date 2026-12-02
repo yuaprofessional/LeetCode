@@ -17,6 +17,7 @@
 | [0169-majority-element](https://github.com/yuaprofessional/LeetCode/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/yuaprofessional/LeetCode/tree/master/0200-number-of-islands) |
 | [0238-product-of-array-except-self](https://github.com/yuaprofessional/LeetCode/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/yuaprofessional/LeetCode/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/yuaprofessional/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/yuaprofessional/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0994-rotting-oranges](https://github.com/yuaprofessional/LeetCode/tree/master/0994-rotting-oranges) |
@@ -26,6 +27,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/yuaprofessional/LeetCode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/yuaprofessional/LeetCode/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/yuaprofessional/LeetCode/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/yuaprofessional/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [2965-find-missing-and-repeated-values](https://github.com/yuaprofessional/LeetCode/tree/master/2965-find-missing-and-repeated-values) |
 ## Two Pointers
@@ -47,6 +49,7 @@
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yuaprofessional/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/yuaprofessional/LeetCode/tree/master/0268-missing-number) |
 ## Sorting
 |  |
 | ------- |
@@ -55,6 +58,7 @@
 | [0075-sort-colors](https://github.com/yuaprofessional/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/yuaprofessional/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/yuaprofessional/LeetCode/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/yuaprofessional/LeetCode/tree/master/0268-missing-number) |
 ## Greedy
 |  |
 | ------- |
@@ -71,6 +75,7 @@
 ## Math
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/yuaprofessional/LeetCode/tree/master/0268-missing-number) |
 | [2965-find-missing-and-repeated-values](https://github.com/yuaprofessional/LeetCode/tree/master/2965-find-missing-and-repeated-values) |
 ## Matrix
 |  |
@@ -143,4 +148,8 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/yuaprofessional/LeetCode/tree/master/0207-course-schedule) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/yuaprofessional/LeetCode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->

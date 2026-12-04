@@ -9,6 +9,7 @@
 | [0015-3sum](https://github.com/yuaprofessional/LeetCode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/yuaprofessional/LeetCode/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/yuaprofessional/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/yuaprofessional/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0041-first-missing-positive](https://github.com/yuaprofessional/LeetCode/tree/master/0041-first-missing-positive) |
 | [0053-maximum-subarray](https://github.com/yuaprofessional/LeetCode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/yuaprofessional/LeetCode/tree/master/0075-sort-colors) |
@@ -58,6 +59,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/yuaprofessional/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yuaprofessional/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/yuaprofessional/LeetCode/tree/master/0268-missing-number) |
 ## Sorting

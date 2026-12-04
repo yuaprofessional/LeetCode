@@ -37,6 +37,7 @@
 | [0169-majority-element](https://github.com/yuaprofessional/LeetCode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/yuaprofessional/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/yuaprofessional/LeetCode/tree/master/0268-missing-number) |
+| [0387-first-unique-character-in-a-string](https://github.com/yuaprofessional/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0523-continuous-subarray-sum](https://github.com/yuaprofessional/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/yuaprofessional/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/yuaprofessional/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -58,6 +59,7 @@
 | ------- |
 | [0125-valid-palindrome](https://github.com/yuaprofessional/LeetCode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/yuaprofessional/LeetCode/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/yuaprofessional/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 ## Binary Search
 |  |
 | ------- |
@@ -110,6 +112,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/yuaprofessional/LeetCode/tree/master/0169-majority-element) |
+| [0387-first-unique-character-in-a-string](https://github.com/yuaprofessional/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -178,4 +181,8 @@
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/yuaprofessional/LeetCode/tree/master/0523-continuous-subarray-sum) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/yuaprofessional/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->

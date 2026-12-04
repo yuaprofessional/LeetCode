@@ -66,6 +66,7 @@
 | [0125-valid-palindrome](https://github.com/yuaprofessional/LeetCode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/yuaprofessional/LeetCode/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/yuaprofessional/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/yuaprofessional/LeetCode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 ## Binary Search
 |  |
 | ------- |
@@ -90,6 +91,7 @@
 | [0011-container-with-most-water](https://github.com/yuaprofessional/LeetCode/tree/master/0011-container-with-most-water) |
 | [0455-assign-cookies](https://github.com/yuaprofessional/LeetCode/tree/master/0455-assign-cookies) |
 | [1710-maximum-units-on-a-truck](https://github.com/yuaprofessional/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/yuaprofessional/LeetCode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -205,4 +207,8 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/yuaprofessional/LeetCode/tree/master/0020-valid-parentheses) |
+## Enumeration
+|  |
+| ------- |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/yuaprofessional/LeetCode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 <!---LeetCode Topics End-->

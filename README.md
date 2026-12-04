@@ -62,6 +62,7 @@
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/yuaprofessional/LeetCode/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/yuaprofessional/LeetCode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/yuaprofessional/LeetCode/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/yuaprofessional/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
@@ -196,4 +197,12 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/yuaprofessional/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/yuaprofessional/LeetCode/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/yuaprofessional/LeetCode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->

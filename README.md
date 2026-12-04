@@ -29,6 +29,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/yuaprofessional/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0994-rotting-oranges](https://github.com/yuaprofessional/LeetCode/tree/master/0994-rotting-oranges) |
 | [1248-count-number-of-nice-subarrays](https://github.com/yuaprofessional/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
+| [1710-maximum-units-on-a-truck](https://github.com/yuaprofessional/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
 | [2965-find-missing-and-repeated-values](https://github.com/yuaprofessional/LeetCode/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
 |  |
@@ -81,11 +82,13 @@
 | [0242-valid-anagram](https://github.com/yuaprofessional/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/yuaprofessional/LeetCode/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/yuaprofessional/LeetCode/tree/master/0455-assign-cookies) |
+| [1710-maximum-units-on-a-truck](https://github.com/yuaprofessional/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/yuaprofessional/LeetCode/tree/master/0011-container-with-most-water) |
 | [0455-assign-cookies](https://github.com/yuaprofessional/LeetCode/tree/master/0455-assign-cookies) |
+| [1710-maximum-units-on-a-truck](https://github.com/yuaprofessional/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
 ## Dynamic Programming
 |  |
 | ------- |

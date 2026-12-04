@@ -35,6 +35,7 @@
 | [0041-first-missing-positive](https://github.com/yuaprofessional/LeetCode/tree/master/0041-first-missing-positive) |
 | [0128-longest-consecutive-sequence](https://github.com/yuaprofessional/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/yuaprofessional/LeetCode/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/yuaprofessional/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/yuaprofessional/LeetCode/tree/master/0268-missing-number) |
 | [0523-continuous-subarray-sum](https://github.com/yuaprofessional/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/yuaprofessional/LeetCode/tree/master/0560-subarray-sum-equals-k) |
@@ -56,6 +57,7 @@
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/yuaprofessional/LeetCode/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/yuaprofessional/LeetCode/tree/master/0242-valid-anagram) |
 ## Binary Search
 |  |
 | ------- |
@@ -70,6 +72,7 @@
 | [0075-sort-colors](https://github.com/yuaprofessional/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/yuaprofessional/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/yuaprofessional/LeetCode/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/yuaprofessional/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/yuaprofessional/LeetCode/tree/master/0268-missing-number) |
 ## Greedy
 |  |

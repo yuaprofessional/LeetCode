@@ -1,36 +1,56 @@
 
 class Solution {
+
+    int MOD = 1000000007;
+
+    long[] dp;
+    long[] gap;
+
     public int numTilings(int n) {
 
-        int MOD = 1000000007;
+        dp = new long[n + 1];
+        gap = new long[n + 1];
 
-        long[] dp = new long[n + 1];
-        long[] gap = new long[n + 1];
+        // -1 means not calculated yet
+        java.util.Arrays.fill(dp, -1);
+        java.util.Arrays.fill(gap, -1);
 
-        dp[0] = 1;
-        dp[1] = 1;
+        return (int) solve(n);
+    }
 
-        gap[0] = 0;
-        gap[1] = 0;
+    public long solve(int n) {
 
-        int i = 2;
-
-        while (i <= n) {
-
-            dp[i] = (
-                dp[i - 1] +
-                dp[i - 2] +
-                2 * gap[i - 1]
-            ) % MOD;
-
-            gap[i] = (
-                gap[i - 1] +
-                dp[i - 2]
-            ) % MOD;
-
-            i++;
+        if (n == 0 || n == 1) {
+            return 1;
         }
 
-        return (int) dp[n];
+        if (dp[n] != -1) {
+            return dp[n];
+        }
+
+        long ans = solve(n - 1)
+                 + solve(n - 2)
+                 + 2 * solveGap(n - 1);
+
+        dp[n] = ans % MOD;
+
+        return dp[n];
+    }
+
+    public long solveGap(int n) {
+
+        if (n == 0 || n == 1) {
+            return 0;
+        }
+
+        if (gap[n] != -1) {
+            return gap[n];
+        }
+
+        long ans = solveGap(n - 1) + solve(n - 2);
+
+        gap[n] = ans % MOD;
+
+        return gap[n];
     }
 }

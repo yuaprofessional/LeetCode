@@ -16,6 +16,7 @@
 | [0088-merge-sorted-array](https://github.com/yuaprofessional/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/yuaprofessional/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/yuaprofessional/LeetCode/tree/master/0128-longest-consecutive-sequence) |
+| [0139-word-break](https://github.com/yuaprofessional/LeetCode/tree/master/0139-word-break) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yuaprofessional/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/yuaprofessional/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/yuaprofessional/LeetCode/tree/master/0189-rotate-array) |
@@ -41,6 +42,7 @@
 | [0001-two-sum](https://github.com/yuaprofessional/LeetCode/tree/master/0001-two-sum) |
 | [0041-first-missing-positive](https://github.com/yuaprofessional/LeetCode/tree/master/0041-first-missing-positive) |
 | [0128-longest-consecutive-sequence](https://github.com/yuaprofessional/LeetCode/tree/master/0128-longest-consecutive-sequence) |
+| [0139-word-break](https://github.com/yuaprofessional/LeetCode/tree/master/0139-word-break) |
 | [0169-majority-element](https://github.com/yuaprofessional/LeetCode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/yuaprofessional/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/yuaprofessional/LeetCode/tree/master/0268-missing-number) |
@@ -68,6 +70,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/yuaprofessional/LeetCode/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/yuaprofessional/LeetCode/tree/master/0125-valid-palindrome) |
+| [0139-word-break](https://github.com/yuaprofessional/LeetCode/tree/master/0139-word-break) |
 | [0242-valid-anagram](https://github.com/yuaprofessional/LeetCode/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/yuaprofessional/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/yuaprofessional/LeetCode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
@@ -101,6 +104,7 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/yuaprofessional/LeetCode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/yuaprofessional/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0139-word-break](https://github.com/yuaprofessional/LeetCode/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/yuaprofessional/LeetCode/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/yuaprofessional/LeetCode/tree/master/0322-coin-change) |
 | [0403-frog-jump](https://github.com/yuaprofessional/LeetCode/tree/master/0403-frog-jump) |
@@ -240,4 +244,16 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/yuaprofessional/LeetCode/tree/master/0322-coin-change) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/yuaprofessional/LeetCode/tree/master/0139-word-break) |
+## Memoization
+|  |
+| ------- |
+| [0139-word-break](https://github.com/yuaprofessional/LeetCode/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/yuaprofessional/LeetCode/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->

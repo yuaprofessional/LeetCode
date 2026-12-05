@@ -47,6 +47,7 @@
 | [0242-valid-anagram](https://github.com/yuaprofessional/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/yuaprofessional/LeetCode/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/yuaprofessional/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [0424-longest-repeating-character-replacement](https://github.com/yuaprofessional/LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0523-continuous-subarray-sum](https://github.com/yuaprofessional/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/yuaprofessional/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/yuaprofessional/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -73,6 +74,7 @@
 | [0139-word-break](https://github.com/yuaprofessional/LeetCode/tree/master/0139-word-break) |
 | [0242-valid-anagram](https://github.com/yuaprofessional/LeetCode/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/yuaprofessional/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [0424-longest-repeating-character-replacement](https://github.com/yuaprofessional/LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/yuaprofessional/LeetCode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 ## Binary Search
 |  |
@@ -113,6 +115,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/yuaprofessional/LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0643-maximum-average-subarray-i](https://github.com/yuaprofessional/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [1248-count-number-of-nice-subarrays](https://github.com/yuaprofessional/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 ## Math

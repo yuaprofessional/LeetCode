@@ -121,6 +121,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/yuaprofessional/LeetCode/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/yuaprofessional/LeetCode/tree/master/0062-unique-paths) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/yuaprofessional/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/yuaprofessional/LeetCode/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/yuaprofessional/LeetCode/tree/master/0198-house-robber) |
@@ -140,6 +141,7 @@
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/yuaprofessional/LeetCode/tree/master/0062-unique-paths) |
 | [0189-rotate-array](https://github.com/yuaprofessional/LeetCode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/yuaprofessional/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/yuaprofessional/LeetCode/tree/master/0268-missing-number) |
@@ -298,4 +300,8 @@
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/yuaprofessional/LeetCode/tree/master/0739-daily-temperatures) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/yuaprofessional/LeetCode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->

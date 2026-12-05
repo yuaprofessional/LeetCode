@@ -40,6 +40,7 @@
 | [1235-maximum-profit-in-job-scheduling](https://github.com/yuaprofessional/LeetCode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1248-count-number-of-nice-subarrays](https://github.com/yuaprofessional/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1710-maximum-units-on-a-truck](https://github.com/yuaprofessional/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
+| [1921-eliminate-maximum-number-of-monsters](https://github.com/yuaprofessional/LeetCode/tree/master/1921-eliminate-maximum-number-of-monsters) |
 | [2965-find-missing-and-repeated-values](https://github.com/yuaprofessional/LeetCode/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
 |  |
@@ -105,6 +106,7 @@
 | [0455-assign-cookies](https://github.com/yuaprofessional/LeetCode/tree/master/0455-assign-cookies) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/yuaprofessional/LeetCode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1710-maximum-units-on-a-truck](https://github.com/yuaprofessional/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
+| [1921-eliminate-maximum-number-of-monsters](https://github.com/yuaprofessional/LeetCode/tree/master/1921-eliminate-maximum-number-of-monsters) |
 ## Greedy
 |  |
 | ------- |
@@ -112,6 +114,7 @@
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/yuaprofessional/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/yuaprofessional/LeetCode/tree/master/0455-assign-cookies) |
 | [1710-maximum-units-on-a-truck](https://github.com/yuaprofessional/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
+| [1921-eliminate-maximum-number-of-monsters](https://github.com/yuaprofessional/LeetCode/tree/master/1921-eliminate-maximum-number-of-monsters) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/yuaprofessional/LeetCode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 ## Dynamic Programming
 |  |

@@ -18,10 +18,16 @@ class Solution {
         while (i < n) {
 
             // Add current element and its index
-            pq.add(new int[]{nums[i], i});
+            int[] current = new int[2];
+
+            current[0] = nums[i];
+            current[1] = i;
+
+            pq.add(current);
 
             // Remove elements outside the window
-            while (pq.peek()[1] <= i - k) {
+            while (!pq.isEmpty() && pq.peek()[1] <= i - k) {
+
                 pq.poll();
             }
 

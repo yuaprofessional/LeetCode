@@ -32,6 +32,7 @@
 | [0523-continuous-subarray-sum](https://github.com/yuaprofessional/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/yuaprofessional/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/yuaprofessional/LeetCode/tree/master/0643-maximum-average-subarray-i) |
+| [0739-daily-temperatures](https://github.com/yuaprofessional/LeetCode/tree/master/0739-daily-temperatures) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/yuaprofessional/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0994-rotting-oranges](https://github.com/yuaprofessional/LeetCode/tree/master/0994-rotting-oranges) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/yuaprofessional/LeetCode/tree/master/1235-maximum-profit-in-job-scheduling) |
@@ -232,6 +233,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/yuaprofessional/LeetCode/tree/master/0020-valid-parentheses) |
+| [0739-daily-temperatures](https://github.com/yuaprofessional/LeetCode/tree/master/0739-daily-temperatures) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -281,4 +283,8 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/yuaprofessional/LeetCode/tree/master/0239-sliding-window-maximum) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/yuaprofessional/LeetCode/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->

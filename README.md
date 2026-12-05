@@ -33,6 +33,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/yuaprofessional/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/yuaprofessional/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0994-rotting-oranges](https://github.com/yuaprofessional/LeetCode/tree/master/0994-rotting-oranges) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/yuaprofessional/LeetCode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1248-count-number-of-nice-subarrays](https://github.com/yuaprofessional/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1710-maximum-units-on-a-truck](https://github.com/yuaprofessional/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
 | [2965-find-missing-and-repeated-values](https://github.com/yuaprofessional/LeetCode/tree/master/2965-find-missing-and-repeated-values) |
@@ -82,6 +83,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/yuaprofessional/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yuaprofessional/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/yuaprofessional/LeetCode/tree/master/0268-missing-number) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/yuaprofessional/LeetCode/tree/master/1235-maximum-profit-in-job-scheduling) |
 ## Sorting
 |  |
 | ------- |
@@ -93,6 +95,7 @@
 | [0242-valid-anagram](https://github.com/yuaprofessional/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/yuaprofessional/LeetCode/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/yuaprofessional/LeetCode/tree/master/0455-assign-cookies) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/yuaprofessional/LeetCode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1710-maximum-units-on-a-truck](https://github.com/yuaprofessional/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
 ## Greedy
 |  |
@@ -112,6 +115,7 @@
 | [0403-frog-jump](https://github.com/yuaprofessional/LeetCode/tree/master/0403-frog-jump) |
 | [0416-partition-equal-subset-sum](https://github.com/yuaprofessional/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0790-domino-and-tromino-tiling](https://github.com/yuaprofessional/LeetCode/tree/master/0790-domino-and-tromino-tiling) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/yuaprofessional/LeetCode/tree/master/1235-maximum-profit-in-job-scheduling) |
 ## Sliding Window
 |  |
 | ------- |

@@ -34,6 +34,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/yuaprofessional/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/yuaprofessional/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0739-daily-temperatures](https://github.com/yuaprofessional/LeetCode/tree/master/0739-daily-temperatures) |
+| [0875-koko-eating-bananas](https://github.com/yuaprofessional/LeetCode/tree/master/0875-koko-eating-bananas) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/yuaprofessional/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0994-rotting-oranges](https://github.com/yuaprofessional/LeetCode/tree/master/0994-rotting-oranges) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/yuaprofessional/LeetCode/tree/master/1235-maximum-profit-in-job-scheduling) |
@@ -88,6 +89,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/yuaprofessional/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yuaprofessional/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/yuaprofessional/LeetCode/tree/master/0268-missing-number) |
+| [0875-koko-eating-bananas](https://github.com/yuaprofessional/LeetCode/tree/master/0875-koko-eating-bananas) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/yuaprofessional/LeetCode/tree/master/1235-maximum-profit-in-job-scheduling) |
 ## Sorting
 |  |

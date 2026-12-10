@@ -30,6 +30,7 @@
 | [0416-partition-equal-subset-sum](https://github.com/yuaprofessional/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/yuaprofessional/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/yuaprofessional/LeetCode/tree/master/0455-assign-cookies) |
+| [0494-target-sum](https://github.com/yuaprofessional/LeetCode/tree/master/0494-target-sum) |
 | [0523-continuous-subarray-sum](https://github.com/yuaprofessional/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/yuaprofessional/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/yuaprofessional/LeetCode/tree/master/0643-maximum-average-subarray-i) |
@@ -129,6 +130,7 @@
 | [0322-coin-change](https://github.com/yuaprofessional/LeetCode/tree/master/0322-coin-change) |
 | [0403-frog-jump](https://github.com/yuaprofessional/LeetCode/tree/master/0403-frog-jump) |
 | [0416-partition-equal-subset-sum](https://github.com/yuaprofessional/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/yuaprofessional/LeetCode/tree/master/0494-target-sum) |
 | [0790-domino-and-tromino-tiling](https://github.com/yuaprofessional/LeetCode/tree/master/0790-domino-and-tromino-tiling) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/yuaprofessional/LeetCode/tree/master/1235-maximum-profit-in-job-scheduling) |
 ## Sliding Window
@@ -266,10 +268,12 @@
 | ------- |
 | [0322-coin-change](https://github.com/yuaprofessional/LeetCode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/yuaprofessional/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/yuaprofessional/LeetCode/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/yuaprofessional/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/yuaprofessional/LeetCode/tree/master/0494-target-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -307,4 +311,8 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/yuaprofessional/LeetCode/tree/master/0062-unique-paths) |
+## Backtracking
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/yuaprofessional/LeetCode/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
